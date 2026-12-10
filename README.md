@@ -150,6 +150,7 @@ My daily LeetCode DSA solutions
 | [0007-reverse-integer](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0007-reverse-integer) |
 | [0292-nim-game](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0292-nim-game) |
 | [0343-integer-break](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0343-integer-break) |
+| [0365-water-and-jug-problem](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0365-water-and-jug-problem) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0486-predict-the-winner](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0486-predict-the-winner) |
 | [0836-rectangle-overlap](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0836-rectangle-overlap) |
@@ -336,12 +337,14 @@ My daily LeetCode DSA solutions
 ## Depth-First Search
 |  |
 | ------- |
+| [0365-water-and-jug-problem](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0365-water-and-jug-problem) |
 | [1267-count-servers-that-communicate](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/1267-count-servers-that-communicate) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3310-remove-methods-from-project](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/3310-remove-methods-from-project) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0365-water-and-jug-problem](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0365-water-and-jug-problem) |
 | [1267-count-servers-that-communicate](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/1267-count-servers-that-communicate) |
 | [3310-remove-methods-from-project](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/3310-remove-methods-from-project) |
 ## Union-Find
@@ -574,10 +577,12 @@ My daily LeetCode DSA solutions
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [0365-water-and-jug-problem](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0365-water-and-jug-problem) |
 | [1201-ugly-number-iii](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [0365-water-and-jug-problem](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0365-water-and-jug-problem) |
 | [1201-ugly-number-iii](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 ## Inclusion-Exclusion Principle
 |  |
@@ -603,4 +608,12 @@ My daily LeetCode DSA solutions
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Bézout's Lemma
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0365-water-and-jug-problem) |
+## Extended Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0365-water-and-jug-problem) |
 <!---LeetCode Topics End-->
