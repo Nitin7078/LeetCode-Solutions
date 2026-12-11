@@ -30,6 +30,7 @@ My daily LeetCode DSA solutions
 | [0486-predict-the-winner](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0486-predict-the-winner) |
 | [0611-valid-triangle-number](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0611-valid-triangle-number) |
 | [0654-maximum-binary-tree](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0654-maximum-binary-tree) |
+| [0695-max-area-of-island](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
 | [0861-score-after-flipping-matrix](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0861-score-after-flipping-matrix) |
 | [0877-stone-game](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0877-stone-game) |
 | [0893-groups-of-special-equivalent-strings](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0893-groups-of-special-equivalent-strings) |
@@ -338,6 +339,7 @@ My daily LeetCode DSA solutions
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0365-water-and-jug-problem) |
+| [0695-max-area-of-island](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
 | [1267-count-servers-that-communicate](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/1267-count-servers-that-communicate) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3310-remove-methods-from-project](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/3310-remove-methods-from-project) |
@@ -345,15 +347,18 @@ My daily LeetCode DSA solutions
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0365-water-and-jug-problem) |
+| [0695-max-area-of-island](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
 | [1267-count-servers-that-communicate](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/1267-count-servers-that-communicate) |
 | [3310-remove-methods-from-project](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/3310-remove-methods-from-project) |
 ## Union-Find
 |  |
 | ------- |
+| [0695-max-area-of-island](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
 | [1267-count-servers-that-communicate](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/1267-count-servers-that-communicate) |
 ## Matrix
 |  |
 | ------- |
+| [0695-max-area-of-island](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
 | [0861-score-after-flipping-matrix](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0861-score-after-flipping-matrix) |
 | [1267-count-servers-that-communicate](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/1267-count-servers-that-communicate) |
 | [1314-matrix-block-sum](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/1314-matrix-block-sum) |
