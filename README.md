@@ -19,6 +19,7 @@ My daily LeetCode DSA solutions
 | [0078-subsets](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0118-pascals-triangle](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0118-pascals-triangle) |
+| [0135-candy](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0135-candy) |
 | [0137-single-number-ii](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0139-word-break) |
 | [0260-single-number-iii](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0260-single-number-iii) |
@@ -96,6 +97,7 @@ My daily LeetCode DSA solutions
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
+| [0135-candy](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0135-candy) |
 | [0611-valid-triangle-number](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0611-valid-triangle-number) |
 | [0861-score-after-flipping-matrix](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0861-score-after-flipping-matrix) |
 | [0969-pancake-sorting](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0969-pancake-sorting) |
