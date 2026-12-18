@@ -80,6 +80,7 @@ My daily LeetCode DSA solutions
 | [3467-transform-array-by-parity](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/3467-transform-array-by-parity) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3527-find-the-most-common-response](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/3527-find-the-most-common-response) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -388,6 +389,7 @@ My daily LeetCode DSA solutions
 | [1352-product-of-the-last-k-numbers](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/2559-count-vowel-strings-in-ranges) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/3312-sorted-gcd-pair-queries) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3903-smallest-stable-index-i](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/3904-smallest-stable-index-ii) |
@@ -452,6 +454,7 @@ My daily LeetCode DSA solutions
 | [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [1641-count-sorted-vowel-strings](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/1641-count-sorted-vowel-strings) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3693-climbing-stairs-ii](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/3751-total-waviness-of-numbers-in-range-i) |
@@ -636,4 +639,8 @@ My daily LeetCode DSA solutions
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
