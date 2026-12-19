@@ -36,6 +36,7 @@ My daily LeetCode DSA solutions
 | [0695-max-area-of-island](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
 | [0861-score-after-flipping-matrix](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0861-score-after-flipping-matrix) |
 | [0877-stone-game](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0877-stone-game) |
+| [0881-boats-to-save-people](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
 | [0893-groups-of-special-equivalent-strings](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0893-groups-of-special-equivalent-strings) |
 | [0969-pancake-sorting](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0969-pancake-sorting) |
 | [0973-k-closest-points-to-origin](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0973-k-closest-points-to-origin) |
@@ -104,6 +105,7 @@ My daily LeetCode DSA solutions
 | [0135-candy](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0135-candy) |
 | [0611-valid-triangle-number](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0611-valid-triangle-number) |
 | [0861-score-after-flipping-matrix](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0861-score-after-flipping-matrix) |
+| [0881-boats-to-save-people](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
 | [0969-pancake-sorting](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0969-pancake-sorting) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/1433-check-if-a-string-can-break-another-string) |
@@ -126,6 +128,7 @@ My daily LeetCode DSA solutions
 | [0075-sort-colors](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0075-sort-colors) |
 | [0274-h-index](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0274-h-index) |
 | [0611-valid-triangle-number](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0611-valid-triangle-number) |
+| [0881-boats-to-save-people](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
 | [0893-groups-of-special-equivalent-strings](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0893-groups-of-special-equivalent-strings) |
 | [0969-pancake-sorting](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0969-pancake-sorting) |
 | [0973-k-closest-points-to-origin](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0973-k-closest-points-to-origin) |
@@ -426,6 +429,7 @@ My daily LeetCode DSA solutions
 | [0075-sort-colors](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0075-sort-colors) |
 | [0143-reorder-list](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0143-reorder-list) |
 | [0611-valid-triangle-number](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0611-valid-triangle-number) |
+| [0881-boats-to-save-people](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
 | [0969-pancake-sorting](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0969-pancake-sorting) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
@@ -643,4 +647,8 @@ My daily LeetCode DSA solutions
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
