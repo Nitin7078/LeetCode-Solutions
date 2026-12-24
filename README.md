@@ -163,6 +163,7 @@ My daily LeetCode DSA solutions
 | [0002-add-two-numbers](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0007-reverse-integer) |
 | [0292-nim-game](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 | [0343-integer-break](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0343-integer-break) |
 | [0365-water-and-jug-problem](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0365-water-and-jug-problem) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -480,6 +481,7 @@ My daily LeetCode DSA solutions
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/1025-divisor-game) |
 | [3227-vowels-game-in-a-string](https://github.com/Nitin7078/LeetCode-Solutions/tree/master/3227-vowels-game-in-a-string) |
 ## Game Theory
